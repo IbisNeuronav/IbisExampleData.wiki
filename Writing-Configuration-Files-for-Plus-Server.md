@@ -11,7 +11,8 @@ Lines 3 to 13 form Servers section, in this case the sever is on the same comput
 
 Line 5 declares the number of available servers.
 
-Every server is described in Element_x section:
+Every server is described in Element_n
+ section:
 * server name
 * address IP
 * port number
@@ -23,8 +24,16 @@ Lines 14 to 20 describe tools used by IBIS, in our case WebCam is the only tool 
 
 Line 15 declares the number of used tools.
 
-Every tool is described in the Element_x section:
+Every tool is described in the Element_n section:
 * tool name 
 * tool type ( Camera, UsProbe or Pointer )
 
+Lines 21 to 28 describe Association section.
+
+Line 22 declares the number of defined associations.
+
+Every association is described in Element_n section:
+* device name
+* tool name
+* tool part 
 
