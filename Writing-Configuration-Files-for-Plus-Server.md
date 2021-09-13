@@ -37,3 +37,6 @@ Every association is described in Element_n section:
 * tool name
 * tool part 
 
+# Plus Server Configuration Files
+
+You may find out how to write Plus config files at [Plus applications user manual](http://perk-software.cs.queensu.ca/plus/doc/nightly/user/Configuration.html).
